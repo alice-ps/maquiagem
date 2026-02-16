@@ -12,9 +12,9 @@ Aqui estão três sugestões rápidas de looks para o Carnaval, com imagens de r
 - Itens e preços (estimados):
 	- Base líquida: R$ 60
 	- Paleta de sombras coloridas: R$ 85
-	- Glitter cosmético (pack): R$ 30
+	- Glitter cosmético (pack): R$ 40
 	- Batom cremoso/neon: R$ 35
-	- Adesivos/strass faciais: R$ 25
+	- Adesivos/strass faciais: R$ 30
 	- Cola para cílios/strass: R$ 15
 	- Pincéis básicos (kit): R$ 50
 - Total estimado: R$ 300
